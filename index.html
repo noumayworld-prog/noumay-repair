@@ -429,6 +429,7 @@ nav.scroll a.nnt{border-color:#b8902f;color:#f3dca3;font-weight:700;background:r
 .dleg button.hot{border-color:#ff7b7f;background:#2a0f12}
 .dleg button i{min-width:8px;width:8px;height:8px;border-radius:4px;background:#e3262b}
 #dsLbs .dlb2{font-size:12px;padding:3px 7px;white-space:normal;max-width:128px;line-height:1.25;text-align:start}}
+#dsLbs.tight .dlb2{font-size:11px;padding:2px 6px}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -2413,7 +2414,7 @@ const L=[
 ['redmib15','xiaomi','RedmiBook','Xiaomi RedmiBook 15 / Redmi Book Pro',2023,'Core i3 / i5 / i7','s',1,'15.6" / 14"','46–72','F2','F12','XMA2101',3],
 ['dynac50','dynabook','Satellite Pro','Dynabook (Toshiba) Satellite Pro C40 / C50',2023,'Core i3 / i5 / i7','v',1,'14" / 15.6"','42','F2','F12','C40-J,C50-J',2],
 ['ip5x1','lenovo','IdeaPad','Lenovo IdeaPad 5 2-in-1 (14AKP10 / 14AHP9 / 16AKP10)',2025,'Ryzen AI 5 340 / AI 7 350, Ryzen 7 8845HS, Core 5 / 7','s',1,'14" / 16" WUXGA touch (OLED option)','57–60','F2 (Fn+F2)','F12 (Fn+F12)','14AKP10,14AHP9,14IRH9,16AKP10,16AHP9,16IRH9',4],
-['ips5g10','lenovo','IdeaPad','Lenovo IdeaPad Slim 5 (14AKP10 / 16AKP10 / 14IMH9)',2025,'Ryzen AI 5 / AI 7, Core Ultra 5 / 7','s',1,'14" / 16" OLED','60–84','F2 (Fn+F2)','F12 (Fn+F12)','14AKP10,16AKP10,14IMH9,16IMH9,14Q8X9',4],
+['ips5g10','lenovo','IdeaPad','Lenovo IdeaPad Slim 5 (14AKP10 / 16AKP10 / 14IMH9)',2025,'Ryzen AI 5 / AI 7, Core Ultra 5 / 7','s',1,'14" / 16" OLED','60–84','F2 (Fn+F2)','F12 (Fn+F12)','14AKP10,16AKP10,14IMH9,16IMH9',4],
 ['ips3g8','lenovo','IdeaPad','Lenovo IdeaPad Slim 3 (15IAN8 / 15AMN8 / 15IRH10)',2024,'Core i3-N305, Ryzen 5 7520U, Core i5-13420H','v',1,'15.6" / 14"','47','F2 (Fn+F2)','F12 (Fn+F12)','15IAN8,15AMN8,15IRU9,15IRH10,14IAN8',3],
 ['ipflex5','lenovo','IdeaPad','Lenovo IdeaPad Flex 5 (14ALC7 / 14IAU7 / 16ABR8)',2023,'Ryzen 5 / 7, Core i5 / i7','s',1,'14" / 16" touch','52.5','F2 (Fn+F2)','F12 (Fn+F12)','14ALC7,14IAU7,14ABR8,16ABR8,16IAU7',3],
 ['v15','lenovo','IdeaPad','Lenovo V15 / V14 (G3 / G4)',2023,'Core i3 / i5, Ryzen 3 / 5','1',1,'15.6" / 14"','38','F2 (Fn+F2)','F12 (Fn+F12)','V15 G3,V15 G4,V14 G4,82TT,83A1',2],
@@ -2440,7 +2441,7 @@ const L=[
 ['tufa14','asus','TUF / ROG','ASUS TUF Gaming A14 (FA401)',2024,'Ryzen AI 9 + RTX 4050–4060','s',1,'14" 165Hz','73','F2','Esc','FA401',4],
 ['tufa15b','asus','TUF / ROG','ASUS TUF Gaming F15 / A15 (FX506 / FA506 / FX507Z)',2022,'Core i5 / Ryzen 5 + GTX 1650 / RTX 3050–3060','2',2,'15.6" 144Hz','48–90','F2','Esc','FX506,FA506,FX507Z,FA507N',3],
 ['strixg18','asus','TUF / ROG','ASUS ROG Strix G18 (G814)',2024,'Core i9 HX + RTX 4070–4080','2',2,'18" 240Hz','90','F2','Esc','G814,G815',5],
-['hpomni','hp','HP','HP OmniBook X / 5 / 7 (14-fe / 16-ap)',2025,'Snapdragon X, Ryzen AI, Core Ultra','s',1,'14" / 16"','59–68','F10','F9 (Esc menu)','14-fe,16-ap,14-fd,14-fb',4],
+['hpomni','hp','HP','HP OmniBook X / 5 / 7 (14-fe / 16-ap)',2025,'Snapdragon X, Ryzen AI, Core Ultra','s',1,'14" / 16"','59–68','F10','F9 (Esc menu)','14-fe,16-ap,14-fd',4],
 ['hp15s','hp','HP','HP 15s (15s-fq / 15s-eq / 15s-du)',2022,'Core i3 / i5, Ryzen 3 / 5','v',1,'15.6"','41','F10','F9 (Esc menu)','15s-fq,15s-eq,15s-du,15s-gr',2],
 ['hp17','hp','HP','HP 17 (17-cn / 17-cp)',2023,'Core i3 / i5, Ryzen 5','2',1,'17.3"','41','F10','F9 (Esc menu)','17-cn,17-cp,17-by',2],
 ['pav14','hp','Pavilion','HP Pavilion 14 / Plus 14 (14-dv / 14-eh / 14-ew)',2023,'Core i5 / i7, Ryzen 5 / 7','v',1,'14" (OLED option)','41–51','F10','F9 (Esc menu)','14-dv,14-eh,14-ew,14-ec',3],
@@ -3639,7 +3640,7 @@ for(const l in X){const T=window.TRTX[l];if(!T)continue;const x=X[l];Object.assi
 <script>
 /* extra internal parts (phone RAM/SoC/storage..., laptop CPU/GPU/CMOS..., PC chipset/SATA...) merged into TRTX[lang] */
 (function(){const X={
-ar:{parts:{soc:"المعالج (SoC)",pram:"الذاكرة RAM (فوق المعالج)",ufs:"ذاكرة التخزين (UFS/NVMe)",modem:"شريحة الشبكة (المودم)",pmic:"شريحة إدارة الطاقة (PMIC)",fcam:"الكاميرا الأمامية",ear:"سماعة المكالمات",vib:"محرك الاهتزاز",mic:"الميكروفون",flex:"الكابل المرن الرئيسي",lcpu:"المعالج (CPU)",lgpu:"كرت الشاشة (GPU + VRAM)",cmos:"بطارية BIOS (CMOS)",edp:"كابل الشاشة (eDP)",lport:"المنافذ الجانبية (USB / HDMI)",pcmos:"بطارية BIOS (CMOS)",chipset:"شريحة الجسر (Chipset)",sata:"قرص SATA (‏2.5 بوصة)",fpanel:"كابلات اللوحة الأمامية"},
+ar:{parts:{soc:"المعالج (SoC)",pram:"الذاكرة RAM (فوق المعالج)",ufs:"ذاكرة التخزين (UFS/NVMe)",modem:"شريحة الشبكة (المودم)",pmic:"شريحة إدارة الطاقة (PMIC)",fcam:"الكاميرا الأمامية",ear:"سماعة المكالمات",vib:"محرك الاهتزاز",mic:"الميكروفون",flex:"الكابل المرن الرئيسي",lcpu:"المعالج (CPU)",lgpu:"كرت الشاشة (GPU + VRAM)",cmos:"بطارية BIOS (CMOS)",edp:"كابل الشاشة (eDP)",lport:"المنافذ الجانبية (USB / HDMI)",pcmos:"بطارية BIOS (CMOS)",chipset:"شريحة الجسر (Chipset)",sata:"قرص SATA مقاس 2.5 بوصة",fpanel:"كابلات اللوحة الأمامية"},
 pd:{soc:["قلب الهاتف: المعالج والرسوميات في شريحة واحدة ملحومة على اللوحة. لا تُفك ولا تُبدّل في البيت.",3],
 pram:["ذاكرة الهاتف العشوائية (RAM). في الهواتف تُركّب فوق المعالج مباشرة (PoP) أو بجانبه، وهي ملحومة: لا تُرقّى ولا تُنزع.",3],
 ufs:["هنا تُحفظ صورك وتطبيقاتك. شريحة ملحومة ومرتبطة بالمعالج؛ تبديلها يحتاج مختصاً وبرمجة.",3],
@@ -4170,8 +4171,8 @@ function buildPhone(m,pf){pf=pf||phProf(null);const W=7.4,Lz=15,rad=pf.rad,sxB=m
  [[.85,-3.2],[3.25,-3.2],[2.05,-1.75]].forEach(([x,z],i)=>part('is'+(i+1),'is',cyl(.16,.08,scr,x,y0+.36,z,16)));
  const port=new THREE.Group();port.add(box(1.3,.35,.6,mat(0x8d939c,{metalness:.8,roughness:.35})));port.add(box(pf.port==='L'?.55:.8,.14,.05,blk,0,0,.31));port.add(box(1.0,.03,1.2,mat(0x5a3d1a),0,-.1,-.8));port.position.set(0,.42,7.0);
  part('port','port',port,{tray:V3(-7.4,.3,7.2)});
- part('spk','spk',box(1.8,.35,.9,mat(0x22252c),-2.2,.4,6.4));
- const vb=new THREE.Group();vb.add(box(1.8,.32,.8,mat(0x9aa0a8,{metalness:.8,roughness:.35})));vb.add(box(.3,.02,.5,gold,-.95,.0,0));vb.position.set(2.2,.4,6.3);part('vib','vib',vb);
+ part('spk','spk',box(1.8,.35,.9,mat(0x22252c),-2.2,.4,6.8));
+ const vb=new THREE.Group();vb.add(box(1.8,.32,.8,mat(0x9aa0a8,{metalness:.8,roughness:.35})));vb.add(box(.3,.02,.5,gold,-.95,.0,0));vb.position.set(2.35,.4,6.75);part('vib','vib',vb);
  part('mic','mic',cyl(.16,.14,mat(0x3a3e46,{metalness:.6}),1.05,.32,7.12,14));
  part('flex','flex',box(.75,.03,7.0,mat(0x8a5a1a,{roughness:.5}),2.75,y0+.06,2.0));
  part('sim','sim',box(.1,.28,2.2,mat(0xa7adb6,{metalness:.85,roughness:.3}),sxF*-3.74,.42,-1.2),{simx:sxF});
@@ -4180,6 +4181,27 @@ function buildPhone(m,pf){pf=pf||phProf(null);const W=7.4,Lz=15,rad=pf.rad,sxB=m
  if(m==='f'){const pv=new THREE.Group();pv.position.set(W/2,.8,0);const s=slab(W-.04,Lz-.04,.12,Math.max(.05,rad-.02),mat(0x17191e,{roughness:.3}));s.position.x=-W/2;pv.add(s);
   const dp=dispPlane(0);dp.position.set(-W/2,.122,0);pv.add(dp);part('screen','screen',pv,{open:new THREE.Euler(0,0,-2.88)})}
  else{const bk=new THREE.Group();bk.add(slab(W-.04,Lz-.04,.1,Math.max(.05,rad-.02),glass));const cb=camBack(pf,sxB,1);cb.position.y=.1;bk.add(cb);bk.position.y=.8;part('back','back',bk,{side:V3(10.6,.8,0)})}
+ // the board wraps around the camera (L-shaped) instead of the lenses going through it
+ (()=>{const bdq=P.board,cq=P.cam;if(!bdq||!cq)return;cq.o.updateMatrixWorld(true);const H=new THREE.Box3();cq.o.traverse(m=>{if(m.isMesh)H.union(new THREE.Box3().setFromObject(m))});
+  const g=.15,hx0=Math.max(-3.3,H.min.x-g),hx1=Math.min(3.3,H.max.x+g),hz0=Math.max(-6.9,H.min.z-g),hz1=Math.min(-2.3,H.max.z+g);if(hx0>=hx1||hz0>=hz1)return;
+  const G=bdq.o,cz=G.position.z,base=G.children[0],m0=base.material;
+  const rects=[[-3.3,hx0,-6.9,-2.3],[hx1,3.3,-6.9,-2.3],[hx0,hx1,-6.9,hz0],[hx0,hx1,hz1,-2.3]].filter(r=>r[1]-r[0]>.05&&r[3]-r[2]>.05);
+  G.remove(base);rects.forEach(([x0,x1,z0,z1])=>{const bx=box(x1-x0,.1,z1-z0,m0,(x0+x1)/2,0,(z0+z1)/2-cz);bx.userData.pid='board';bx.userData.e0=base.userData.e0;G.add(bx)});
+  G.children.slice().forEach(c=>{const x=c.position.x,z=c.position.z+cz;if(c!==base&&c.geometry&&c.geometry.parameters&&c.geometry.parameters.height===.06&&x>hx0&&x<hx1&&z>hz0&&z<hz1)G.remove(c)})})();
+ // keep board chips out from under the camera lenses and other fixed parts: move a chip to the nearest free spot on the board
+ (()=>{const bxs=o=>{o.updateMatrixWorld(true);const L=[];o.traverse(m=>{if(m.isMesh){const b=new THREE.Box3().setFromObject(m);if(!b.isEmpty())L.push(b)}});return L};
+  const hitY=b=>b.max.y>.2&&b.min.y<.62;
+  const fixed=['cam','fcam','ear','batcon','dispcon','plate','battery'].filter(k=>P[k]).flatMap(k=>bxs(P[k].o)).filter(hitY);
+  const placed=[];const G=[['soc','pram'],['ufs'],['modem'],['pmic'],['is1'],['is2'],['is3']].filter(g=>P[g[0]]);
+  const fp=g=>{const b=new THREE.Box3();g.forEach(k=>bxs(P[k].o).forEach(x=>b.union(x)));return b};
+  const clash=(b,dx,dz,g=.08)=>{const x0=b.min.x+dx-g,x1=b.max.x+dx+g,z0=b.min.z+dz-g,z1=b.max.z+dz+g;
+   if(x0<-3.3||x1>3.3||z0<-6.9||z1>-2.3)return true;
+   return fixed.concat(placed).some(o=>o.max.x>x0&&o.min.x<x1&&o.max.z>z0&&o.min.z<z1)};
+  for(const g of G){const b=fp(g);let best=null;
+   if(!clash(b,0,0))best=[0,0];else for(const gm of [.08,.02,-.06]){let bd=1e9;for(let dx=-6.5;dx<=6.5;dx+=.1)for(let dz=-4.5;dz<=4.5;dz+=.1){const d=dx*dx+dz*dz;if(d<bd&&!clash(b,dx,dz,gm)){bd=d;best=[dx,dz]}}if(best)break}
+   if(!best)best=[0,0];
+   g.forEach(k=>{const q=P[k];q.o.position.x+=best[0];q.o.position.z+=best[1];q.hp.copy(q.o.position);q.tp.copy(q.o.position)});
+   const nb=b.clone();nb.min.x+=best[0];nb.max.x+=best[0];nb.min.z+=best[1];nb.max.z+=best[1];placed.push(nb)}})();
  FR={c:V3(.6,0,.6),dir:V3(0,.86,.52).normalize(),w:21.8,h:14.5};
  const fl=new THREE.Mesh(new THREE.CircleGeometry(40,48),new THREE.MeshBasicMaterial({color:0x0b0c10}));fl.rotation.x=-Math.PI/2;fl.position.y=-.5;fl.userData.floor=1;S.add(fl)}
 
@@ -4217,14 +4239,14 @@ function buildPC(){const dark=mat(0x15171c,{metalness:.6,roughness:.45}),blk=mat
  const psu=new THREE.Group();psu.add(box(1.5,.86,1.5,mat(0x111216,{metalness:.4,roughness:.6})));const pf=new THREE.Mesh(new THREE.TorusGeometry(.5,.04,8,30),mat(0x2a2d35));pf.rotation.x=Math.PI/2;pf.position.y=-.44;psu.add(pf);psu.add(box(.6,.02,.4,mat(0xd9a520),0,.44,.3));
  psu.position.set(-1.4,-1.85,-.25);part('psu','psu',psu,{stg:V3(8.4,-1.85,-.25)});
  const cab=(x,y,z,w,h,pts)=>{const g=new THREE.Group();g.add(box(w,h,.16,mat(0x1a1b1f)));g.add(tube(pts,.05,mat(0x0b0c0f,{roughness:.8})));g.position.set(x,y,z);return g};
- part('c24','c24',cab(.25,.65,-.86,.14,.55,[[0,0,.06],[.35,-.1,.2],[.6,-1.1,.3],[-.9,-2.1,.55]]));
+ part('c24','c24',cab(.25,.65,-.86,.14,.55,[[0,0,.06],[.4,-.1,.2],[.78,-.9,.3],[.72,-1.7,.4],[-.9,-2.1,.55]]));
  part('c8','c8',cab(-1.9,1.72,-.86,.26,.12,[[0,.04,.06],[.1,.35,.1],[-.25,.45,-.2],[-.28,.4,-.42]]),{loose:V3(.1,.12,.22)});
  const cg=cab(.2,-.3,.33,.32,.14,[[0,0,.08],[.45,.05,.3],[.9,-.9,.35],[-.2,-1.4,.2]]);part('cg','cg',cg,{loose:V3(.5,.3,.6)});
  const pn=box(4.4,4.6,.04,mat(0x9fb4c8,{transparent:true,opacity:.2,roughness:.05,metalness:.1}),0,0,1.17);pn.material.depthWrite=false;part('panel','panel',pn,{gop:1,goff:V3(0,0,1.4)});
  FR={c:V3(3.3,.1,0),dir:V3(.12,.2,1).normalize(),w:12.6,h:5.6};
  const fl=new THREE.Mesh(new THREE.CircleGeometry(30,48),new THREE.MeshBasicMaterial({color:0x0b0c10}));fl.rotation.x=-Math.PI/2;fl.position.y=-2.34;S.add(fl)}
 /* ---------- laptop model (built from the device's data) ---------- */
-function lpProf(d){const id=d?d.id:'';const inch=parseFloat((d&&d.screen)||'15.6')||15.6;const mac=!!d&&d.brand==='apple';
+function lpProf(d){const id=d?d.id:'';const inch=(m=>m?Math.min(18,Math.max(11,parseFloat(m[1]))):15.6)(String((d&&d.screen)||'15.6').match(/([0-9]+(?:\.[0-9]+)?)\s*(?:"|”|″|inch|$)/));const mac=!!d&&d.brand==='apple';
  const gpu=!!d&&/RTX|GTX|Radeon RX/.test(d.cpu),game=/tuf|strix|g14|g16z|scar|legion|legpro|loq|ipg3|victus|omen|g15|g16$|nitro|helios|katana|gf63|cyborg|sword|stealth|raider|awm|awx|blade|aorus|gbg5/.test(id),think=!!d&&d.series==='ThinkPad',thin=/zb14|zbduo|vbs14|yogas7|yoga7|x1c|xps13|xps14|swiftgo|swift3|swiftx|mba|surf|envy|spec|omentr|pavaero|ips5|ip5pro|modern|prest|g14|g16z|mbp|gb4pro|gb3u|mb14h|mbxpro|gram|blade14/.test(id);
  return {inch,mac,game,think,T:game?2.5:thin?1.45:1.9,body:mac?(/mbp/.test(id)?0x3a3c41:0xc3c6cb):game?0x1d1f24:think?0x1b1b1d:(d&&(d.brand==='hp'||d.brand==='lg'||d.brand==='huawei')?0xb9bcc2:d&&d.brand==='samsung'?0x3a3d44:0x8d9198),
   acc:game?(/^(asus|msi|acer)$/.test(d.brand)?0xe3262b:d.brand==='razer'?0x44d62c:0x2f7cf6):0,fans:/^mba_/.test(id)?0:(game||gpu)?2:1,ram:d?d.ramSlots:'2',m2:d?d.m2:1,num:inch>=15.5&&!mac,hue:mac?205:game?355:212}}
@@ -4252,18 +4274,18 @@ function buildLaptop(pf,closed){const W=pf.inch*2.2,D=W*.68,T=pf.T,R=1.1,body=ma
  const hg=new THREE.Group();[-1,1].forEach(a=>hg.add(cyl(.42,4,mat(0x3a3d44,{metalness:.8}),a*W*.3,T-.1,-D/2+.3).rotateZ(Math.PI/2)));part('hinge','hinge',hg);
  const y=.2;const bd=new THREE.Group();bd.add(box(W*.7,.12,D*.36,mat(0x13261c,{roughness:.55})));(pf.fans===2?[[W*.2,D*.1],[W*.02,D*.12]]:[[W*.2,D*.1],[-W*.25,-D*.1],[W*.02,D*.12]]).forEach(([x,z])=>bd.add(box(1.4,.14,1.0,blk,x,.1,z)));bd.position.set(0,y+.06,-D*.2);part('lboard','lboard',bd);
  const cp=new THREE.Group();cp.add(box(2.2,.12,2.2,mat(0x1d4a32)));cp.add(box(1.2,.1,1.2,mat(0xb9bcc3,{metalness:.8}),0,.1,0));cp.position.set(-W*.05,y+.18,-D*.2);part('lcpu','lcpu',cp);
- if(pf.fans===2){const gp=new THREE.Group();gp.add(box(2.4,.12,2.4,mat(0x1d4a32)));gp.add(box(1.4,.1,1.4,mat(0x0e0f12,{roughness:.25}),0,.1,0));[[-1.7,0],[1.7,0],[0,-1.7],[0,1.7]].forEach(([a,b])=>gp.add(box(.8,.1,.8,mat(0x15171b),a,.1,b)));gp.position.set(-W*.25,y+.18,-D*.3);part('lgpu','lgpu',gp)}
+ if(pf.fans===2){const gp=new THREE.Group();gp.add(box(2.4,.12,2.4,mat(0x1d4a32)));gp.add(box(1.4,.1,1.4,mat(0x0e0f12,{roughness:.25}),0,.1,0));[[-1.7,0],[1.7,0],[0,-1.7],[0,1.7]].forEach(([a,b])=>gp.add(box(.8,.1,.8,mat(0x15171b),a,.1,b)));gp.position.set(-W*.15,y+.18,-D*.27);part('lgpu','lgpu',gp)}
  const cm=new THREE.Group();cm.add(cyl(.6,.14,mat(0xc0c4cb,{metalness:.85,roughness:.3})));cm.add(box(.5,.02,.9,mat(0xd9a520),.55,0,0));cm.position.set(W*.29,y+.22,-D*.03);part('cmos','cmos',cm);
- part('edp','edp',tube([[-W*.14,y+.3,-D*.12],[-W*.14,y+.45,-D*.4],[-W*.14,T-.35,-D*.47]],.22,mat(0x2b2e36,{roughness:.6})));
+ const ey=Math.min(1.02,T-.48);part('edp','edp',tube([[-W*.17,y+.3,-D*.15],[-W*.17,y+ey-.05,-D*.2],[-W*.17,y+ey,-D*.4],[-W*.17,T-.35,-D*.47]],.14,mat(0x2b2e36,{roughness:.6})));
  const po=new THREE.Group();po.add(box(1.0,.4,1.3,mat(0xb9bcc3,{metalness:.85}),W*.465,0,-D*.12));po.add(box(1.0,.4,1.3,mat(0xb9bcc3,{metalness:.85}),W*.465,0,D*.0));po.add(box(1.0,.55,1.6,mat(0x2a2d35,{metalness:.5}),-W*.465,.05,-D*.08));po.add(box(1.0,.45,1.3,mat(0x2a2d35,{metalness:.5}),-W*.465,0,D*.04));po.position.y=y+.3;part('lport','lport',po);
  const bt=new THREE.Group();bt.add(box(W*.6,.55,D*.3,mat(0x23262c,{roughness:.6})));bt.add(box(W*.2,.01,D*.12,mat(0xd9d9d9),W*.15,.28,0));bt.position.set(0,y+.3,D*.2);part('lbat','lbat',bt);
  part('lbcon','lbcon',box(1.3,.22,.7,mat(0xc77a1c,{roughness:.5}),W*.05,y+.25,D*.03));
  const fx=pf.fans===2?[-W*.3,W*.3]:pf.fans===1?[W*.3]:[];
  if(fx.length){const fg=new THREE.Group();fx.forEach(x=>{fg.add(cyl(D*.11,.45,mat(0x1a1c21),x,y+.35,-D*.27));for(let i=0;i<9;i++){const bl=box(D*.09,.3,.35,mat(0x2a2d34),x,y+.35,-D*.27);bl.rotation.y=i*Math.PI*2/9;bl.translateX(D*.05);fg.add(bl)}fg.add(box(D*.12,.4,.4,mat(0x6e737c,{metalness:.8}),x+(x<0?-1:1)*D*.12,y+.35,-D*.36))});part('fan','fan',fg);
-  const hp=new THREE.Group();fx.forEach(x=>hp.add(tube([[-W*.05,y+.35,-D*.2],[x*.5,y+.5,-D*.24],[x+(x<0?-1:1)*D*.12,y+.45,-D*.36]],.28,mat(0xb87333,{metalness:.85,roughness:.3}))));part('hp','hp',hp)}
+  const hp=new THREE.Group();fx.forEach(x=>hp.add(tube([[-W*.05,y+.55,-D*.2],[x*.5,y+.62,-D*.25],[x+(x<0?-1:1)*D*.12,y+.66,-D*.36]],.2,mat(0xb87333,{metalness:.85,roughness:.3}))));part('hp','hp',hp)}
  else part('hp','hp',box(W*.24,.05,D*.2,mat(0x8a8d93,{metalness:.7}),-W*.05,y+.35,-D*.2));
  if(pf.ram==='s'){const ch=new THREE.Group();[[-W*.05-2.2,-D*.2],[-W*.05+2.2,-D*.2],[-W*.05,-D*.2-2],[-W*.05,-D*.2+2]].forEach(([x,z])=>ch.add(box(1.4,.16,1.0,mat(0x0e0f12,{roughness:.3}),x,y+.2,z)));part('chips','chips',ch)}
- else{const n=pf.ram==='2'?2:1;for(let i=0;i<n;i++){const r=new THREE.Group();r.add(box(6.9,.08,3.0,mat(0x1d4a32)));for(let k=0;k<4;k++)r.add(box(1.1,.1,.9,mat(0x0e0f12),-2.4+k*1.6,.05,.2));r.position.set(W*.18,y+.3+i*.22,-D*.16);part('lram'+(i+1),'lram',r)}}
+ else{const n=pf.ram==='2'?2:1;for(let i=0;i<n;i++){const r=new THREE.Group();r.add(box(6.9,.08,3.0,mat(0x1d4a32)));for(let k=0;k<4;k++)r.add(box(1.1,.1,.9,mat(0x0e0f12),-2.4+k*1.6,.05,.2));r.position.set(Math.max(W*.225-3.55,-W*.05+4.65),y+.3+i*.22,-D*.16);part('lram'+(i+1),'lram',r)}}
  for(let i=0;i<(pf.m2||0);i++){const s=new THREE.Group();s.add(box(8,.06,2.2,mat(0x1d4a32)));s.add(box(2,.08,1.6,mat(0x0e0f12),-1.5,.04,0));s.add(box(2,.08,1.6,mat(0x0e0f12),1.5,.04,0));s.position.set(i?W*.05:-W*.24,y+.25,i?-D*.02:-D*.08);part('lssd'+(i+1),'lssd',s)}
  part('wifi','wifi',box(2.2,.06,3,mat(0x1d4a32),W*.38,y+.25,-D*.08));
  const sp=new THREE.Group();[-1,1].forEach(a=>sp.add(box(4,.45,2,mat(0x22252c),a*W*.42,y+.3,D*.3)));part('lspk','lspk',sp);
@@ -4441,13 +4463,18 @@ function shLeg(){const lg=g$('dsLeg');if(!lg)return;const keys=[];SH.ctx.PL.forE
  const sig=keys.join()+lang();if(lg.dataset.sig!==sig){lg.dataset.sig=sig;lg.innerHTML=keys.map(k=>`<button data-k="${k}"><i></i>${esc(T.parts[k]||k)}</button>`).join('')}
  lg.hidden=!!SH.op;lg.querySelectorAll('[data-k]').forEach(b=>b.classList.toggle('hot',b.dataset.k===SH.sel))}
 function shLabels(){const box=g$('dsLbs'),sv=g$('dsSv'),st=g$('dsSt'),w=st.clientWidth,h=st.clientHeight;if(w<620)shLeg();
- const show=SH.e>.35;if(!show&&!SH.sel){if(box.childElementCount)box.innerHTML='';if(sv.innerHTML)sv.innerHTML='';return}
+ const show=SH.e>.35;if(!show&&!SH.sel){if(box.childElementCount){box.innerHTML='';box.dataset.sig=''}if(sv.innerHTML)sv.innerHTML='';return}
  const compact=w<620,keys=[];SH.ctx.PL.forEach(p=>{if(!keys.includes(p.key))keys.push(p.key)});
  let list=show?keys:[];if(SH.sel&&!list.includes(SH.sel))list.push(SH.sel);
  if(box.dataset.sig!==list.join()+lang()){box.dataset.sig=list.join()+lang();box.innerHTML=list.map(k=>`<button class="dlb2" data-k="${k}">${esc(T.parts[k]||k)}</button>`).join('')}
  const it=[];box.querySelectorAll('[data-k]').forEach(el=>{const k=el.dataset.k;el.classList.toggle('hot',k===SH.sel);const ps=SH.ctx.PL.filter(p=>p.key===k);const b=new THREE.Box3();ps.forEach(p=>b.expandByObject(p.o));if(b.isEmpty())return el.style.visibility='hidden';
   const c=b.getCenter(V3()).project(SH.C);if(c.z>1)return el.style.visibility='hidden';it.push({el,k,x:(c.x+1)/2*w,y:(1-c.y)/2*h,lw:el.offsetWidth,lh:el.offsetHeight})});
- const top=compact?60:60,bot=h-(compact?8:76);let L=[],Rr=[];if(compact){const srt=[...it].sort((a,b)=>a.x-b.x),hf=Math.ceil(srt.length/2);L=srt.slice(0,hf);Rr=srt.slice(hf)}else it.forEach(o=>(o.x<w/2?L:Rr).push(o));
+ const sr=st.getBoundingClientRect(),tbE=st.querySelector('.tabs'),ctE=st.querySelector('.ctl');
+ const top=Math.max(60,tbE?tbE.getBoundingClientRect().bottom-sr.top+8:60),bot=ctE&&ctE.parentElement===st&&getComputedStyle(ctE).position==='absolute'?Math.min(h-8,ctE.getBoundingClientRect().top-sr.top-8):h-(compact?8:76);
+ let L=[],Rr=[];if(compact){const srt=[...it].sort((a,b)=>a.x-b.x),hf=Math.ceil(srt.length/2);L=srt.slice(0,hf);Rr=srt.slice(hf)}else it.forEach(o=>(o.x<w/2?L:Rr).push(o));
+ {const gp=compact?4:6,lh0=it.length?it.reduce((s,o)=>s+o.lh,0)/it.length:24,lh=box.classList.contains('tight')?(box._lh||lh0*1.2):(box._lh=lh0),cap=Math.max(1,Math.floor((bot-top+gp)/(lh+gp)));
+  while(L.length>cap&&Rr.length<cap){L.sort((a,b)=>a.x-b.x);Rr.push(L.pop())}while(Rr.length>cap&&L.length<cap){Rr.sort((a,b)=>a.x-b.x);L.push(Rr.shift())}
+  box.classList.toggle('tight',L.length>cap||Rr.length>cap)}
  let svs='';[[L,0],[Rr,1]].forEach(([col,right])=>{col.sort((a,b)=>a.y-b.y);let yy=top;col.forEach(o=>{let ly=Math.max(yy,Math.min(bot-o.lh,o.y-o.lh/2));yy=ly+o.lh+(compact?4:6);o.ly=ly});
   for(let i=col.length-1;i>=0;i--){const o=col[i],mx=i===col.length-1?bot-o.lh:col[i+1].ly-o.lh-(compact?4:6);if(o.ly>mx)o.ly=Math.max(top,mx)}
   col.forEach(o=>{const lx=right?w-o.lw-(compact?5:10):(compact?5:10);o.el.style.visibility='visible';o.el.style.transform=`translate(${lx.toFixed(0)}px,${o.ly.toFixed(0)}px)`;
